@@ -7,26 +7,37 @@ import {
   auditActionToDescription,
   formatToAuditDate,
 } from "../../utils/formatters";
+import { useUsers } from "../../hooks/user/useUsers";
 
 const S = useStyles(style);
 const TS = useStyles(tableStyle);
-// const BS = useStyles(buttonStyle);
 
 export function Option3() {
   const headers = ["Czas", "Informacja"];
 
-  const { audits } = useAudit();
+  const {
+    audits,
+    register,
+    paginationInformation,
+    setPaginationRows,
+    setPaginationPage,
+    lastPage,
+    handleSubmit,
+  } = useAudit();
+  const { users } = useUsers();
 
   return (
     <div>
       <div className={TS(`stuff-table`)}>
         <div className={` ${S(`table-footer`)}`}>
-          <div>{}</div>
+          <div>{paginationInformation()}</div>
           <div className={` ${S(`pagination`)}`}>
             {" Ilość wierszy:"}
             <select
               name="pagination-rows"
-              // onChange={(event) => {}}
+              onChange={(event) => {
+                setPaginationRows(Number(event.target.value));
+              }}
               className={S(`custom-select`)}
             >
               <option key={10} value="10">
@@ -51,9 +62,53 @@ export function Option3() {
             <div> Strona:</div>
             <select
               name="pagination-rows"
-              // onChange={(event) => {}}
+              onChange={(event) => {
+                setPaginationPage(Number(event.target.value));
+              }}
               className={S(`custom-select`)}
-            ></select>
+            >
+              {Array.from({ length: lastPage }, (_, i) => (
+                <option key={i + 1} value={i + 1}>
+                  {i + 1}
+                </option>
+              ))}
+            </select>
+            <select
+              {...register("instructorId", {
+                setValueAs: (value: string) =>
+                  value === "" || value === "0" ? null : Number(value),
+              })}
+              className={S(`custom-select`)}
+            >
+              <option value="">Wszyscy instruktorzy</option>
+              {users.map((user) => {
+                return (
+                  <option key={user.id} value={user.id}>
+                    {user.name}
+                  </option>
+                );
+              })}
+            </select>
+            <input
+              type="date"
+              {...register("appointmentDate", {
+                setValueAs: (value: string) =>
+                  value === "" || value === "0" ? null : value,
+              })}
+              className={S(`custom-select`)}
+            />
+            <button
+              type="submit"
+              // className={
+              //   filterActive
+              //     ? S(`filter-button form-filters-active`)
+              //     : S(`form-filters-inactive filter-button`)
+              // }
+
+              // onClick={() => readData()}
+            >
+              Filtruj
+            </button>
           </div>
         </div>
         <div className={`${S(`stuff-table-row`)} ${TS(`th-cell`)}`}>
