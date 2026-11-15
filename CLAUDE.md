@@ -1,4 +1,4 @@
-# michal-site
+# ski-school-site
 
 Repo layout: `website/` (Vite + React frontend) and `server/` (NestJS backend), each with its own `package.json`.
 
@@ -6,7 +6,7 @@ Repo layout: `website/` (Vite + React frontend) and `server/` (NestJS backend), 
 
 ### Issue tracker
 
-Issues live in GitHub Issues for `MareKor27/michal-site`, managed with the `gh` CLI. See `docs/agents/issue-tracker.md`.
+Issues live in GitHub Issues for `MareKor27/ski-school-site`, managed with the `gh` CLI. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
