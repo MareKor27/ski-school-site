@@ -22,7 +22,7 @@ export function Option3() {
     setPaginationRows,
     setPaginationPage,
     lastPage,
-    handleSubmit,
+    // handleSubmit,
   } = useAudit();
   const { users } = useUsers();
 

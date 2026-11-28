@@ -3,7 +3,6 @@ import {
   AtSign,
   Globe,
   Hotel,
-  ExternalLink,
   Trophy,
   MountainSnow,
   HandCoins,
