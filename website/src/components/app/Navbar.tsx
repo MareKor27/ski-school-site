@@ -100,7 +100,8 @@ export function Navbar() {
                   setShowSidebar(false);
                 }}
               >
-                Zima-Oferta
+                Zima-Oferta <br />
+                26/27
                 <span
                   className={style["arrow"]}
                   onClick={() => {
@@ -125,17 +126,17 @@ export function Navbar() {
             >
               <li>
                 <Link
-                  to={Paths.OFFER.TRIP_POLAND_JAWORKI.absolute}
+                  to={Paths.OFFER.TRIP_POLAND_MOUNTAINS.absolute}
                   onClick={() => {
                     setShowSidebar(false);
                     setShowWinterSubmenu(false);
                   }}
                 >
-                  Weekend narciarski - Jaworki
+                  Weekend w polskich górach
                 </Link>
               </li>
 
-              <li>
+              {/* <li>
                 <Link
                   to={Paths.OFFER.TRIP_ITALY.absolute}
                   onClick={() => {
@@ -145,7 +146,7 @@ export function Navbar() {
                 >
                   Włochy 2026
                 </Link>
-              </li>
+              </li> */}
 
               <li>
                 <Link
@@ -156,6 +157,7 @@ export function Navbar() {
                   }}
                 >
                   Jednodniowe wyjazdy narciarskie
+                  <br /> (blisko Warszawy)
                 </Link>
               </li>
             </ul>

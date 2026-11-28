@@ -25,9 +25,11 @@ export function OneDayTripsView() {
         <link rel="canonical" href={canonicalUrl} />
       </Helmet>
       <Content className={"content"}>
-        <Breadcrums namePage={"Zima-Oferta / Wyjazdy jednodniowe"} />
+        <Breadcrums
+          namePage={"Zima-Oferta 26/27 / Wyjazdy jednodniowe (blisko Warszawy)"}
+        />
         <TextBox>
-          <h1>Wyjazdy jednodniowe</h1>
+          <h1>Wyjazdy jednodniowe (blisko Warszawy)</h1>
           <img
             className={s(`contentimg imgRight`)}
             src="/images/gallery/sabat-krajno/sabat-krajno-2.webp"
@@ -181,8 +183,11 @@ export function OneDayTripsView() {
               szkoleniowych bezpośrednio przy wyciągu
             </li>
           </ul>
-          <h2 className={s("trip-price")}>CENA: 395 zł</h2>
-
+          <h2 className={s("trip-price")}>CENA: 395 zł*</h2>
+          <p>
+            * Cena obowiązująca w sezonie 25/26 i może ulec zmianie po
+            aktualizacji cen karnetów w Stacjach narciarskich w sezonie 26/27.
+          </p>
           <h3>CENA ZAWIERA</h3>
           <ul>
             <li className={s(`without-tree`)}>

@@ -7,13 +7,13 @@ export const Paths = {
       absolute: "/zima-oferta/wyjazd-do-wloch",
       routerConfig: "zima-oferta/wyjazd-do-wloch",
     },
-    TRIP_POLAND_JAWORKI: {
-      absolute: "/zima-oferta/wyjazd-do-jaworek",
-      routerConfig: "zima-oferta/wyjazd-do-jaworek",
+    TRIP_POLAND_MOUNTAINS: {
+      absolute: "/zima-oferta/weekend-w-polskich-gorach",
+      routerConfig: "zima-oferta/weekend-w-polskich-gorach",
     },
     ONEDAY_TRIPS: {
-      absolute: "/zima-oferta/jednodniowe-wyjazdy",
-      routerConfig: "zima-oferta/jednodniowe-wyjazdy",
+      absolute: "/zima-oferta/jednodniowe-wyjazdy-blisko-warszawy",
+      routerConfig: "zima-oferta/jednodniowe-wyjazdy-blisko-warszawy",
     },
   },
 

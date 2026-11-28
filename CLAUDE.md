@@ -1,6 +1,6 @@
 # ski-school-site
 
-Repo layout: `website/` (Vite + React frontend) and `server/` (NestJS backend), each with its own `package.json`.
+Repo layout: `website/` (Vite + React frontend) and `build/` (compose.yml, nginx configs). The NestJS backend lives in its own repo, `MareKor27/ski-school-server`.
 
 ## Agent skills
 

@@ -24,7 +24,7 @@ export function MainOffertView() {
         <link rel="canonical" href={canonicalUrl} />
       </Helmet>
       <Content className={"content"}>
-        <Breadcrums namePage={"Zima-Oferta"} />
+        <Breadcrums namePage={"Zima-Oferta 26/27"} />
         <TextBox>
           <h1>Zimowa Oferta dopasowana do Ciebie</h1>
           <img
@@ -54,7 +54,7 @@ export function MainOffertView() {
           <div className={s(`image-section`)}>
             <img
               src="/images/trips/2026/winter/jaworki/jaworki-2026-8.webp"
-              alt="Stock w Jaworkach"
+              alt="Stok w Jaworkach"
             />
             <div className={s(`country-information`)}>
               <img
@@ -65,34 +65,35 @@ export function MainOffertView() {
             </div>
           </div>
           <div className={s(`information-section`)}>
-            <h2>Weekend narciarski w&nbsp;Jaworkach</h2>
+            <h2>Weekend w polskich górach</h2>
             <div className={s(`location`)}>
               <div className={s(`icon`)}>
                 <MapPin size={25} strokeWidth={1.5} />
               </div>
-              <p>Jaworki Homole</p>
+              <p>ustalamy wspólnie :-)</p>
             </div>
             <div className={s(`date`)}>
               <div className={s(`icon`)}>
                 <CalendarFold size={25} strokeWidth={1.5} />
               </div>
-              <p>5 – 8 III 2026 r.</p>
+              <p>Do ustalenia</p>
             </div>
             <p className={s(`description`)}>
-              Weekendowy wyjazd narciarski do malowniczej miejscowości
-              Jaworki-Homole w Pieninach, to już sprawdzona kopia naszej
-              propozycji z zeszłego sezonu.
+              Wyjazd często ma charakter przedłużonego weekendu: wyjazd w
+              czwartek po szkole lub po pracy i powrót po niedzielnych nartach.
+              Szkolenie w grupach lub indywidualnie w zależności od zapisów,
+              poziomu zaawansowania i wieku narciarzy lub snowboardzistów.
             </p>
           </div>
           <div className={s(`read-more`)}>
             <button>
-              <Link to={Paths.OFFER.TRIP_POLAND_JAWORKI.absolute}>
+              <Link to={Paths.OFFER.TRIP_POLAND_MOUNTAINS.absolute}>
                 Zobacz Szczegóły
               </Link>
             </button>
           </div>
         </div>
-        <div className={s(`box-offert`)}>
+        {/* <div className={s(`box-offert`)}>
           <div className={s(`image-section`)}>
             <img
               src="/images/trips/2026/winter/ravascletto_zoncolan/ravascletto_zoncolan1.webp"
@@ -128,7 +129,7 @@ export function MainOffertView() {
               <Link to={Paths.OFFER.TRIP_ITALY.absolute}>Zobacz Szczegóły</Link>
             </button>
           </div>
-        </div>
+        </div> */}
         <div className={s(`box-offert`)}>
           <div className={s(`image-section`)}>
             <img
@@ -144,7 +145,7 @@ export function MainOffertView() {
             </div>
           </div>
           <div className={s(`information-section`)}>
-            <h2>Wyjazdy jednodniowe</h2>
+            <h2>Wyjazdy jednodniowe (blisko Warszawy)</h2>
             <div className={s(`location`)}>
               <div className={s(`icon`)}>
                 <MapPin size={25} strokeWidth={1.5} />
@@ -165,7 +166,11 @@ export function MainOffertView() {
             </p>
           </div>
           <div className={s(`read-more`)}>
-            <button>Zobacz Szczegóły</button>
+            <button>
+              <Link to={Paths.OFFER.ONEDAY_TRIPS.absolute}>
+                Zobacz Szczegóły
+              </Link>
+            </button>
           </div>
         </div>
       </div>

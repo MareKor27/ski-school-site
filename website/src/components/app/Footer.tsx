@@ -31,7 +31,7 @@ export function Footer() {
             O nas
           </Link>
           <Link className={style["button-nav"]} to={Paths.OFFER.INDEX.absolute}>
-            Zima-Oferta
+            Zima-Oferta 26/27
           </Link>
           <Link className={style["button-nav"]} to={Paths.PRICE_LIST.absolute}>
             Cennik

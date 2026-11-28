@@ -57,7 +57,7 @@ function App() {
           element={<WinterTripToItaly2025 />}
         />
         <Route
-          path={Paths.OFFER.TRIP_POLAND_JAWORKI.absolute}
+          path={Paths.OFFER.TRIP_POLAND_MOUNTAINS.absolute}
           element={<SkiWeekendPoland />}
         />
         <Route

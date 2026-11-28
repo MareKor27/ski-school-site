@@ -42,7 +42,8 @@ export function WinterTripToItaly2025View() {
     <Contener className="body-arranged-md">
       <Helmet>
         <title>
-          Zorganizowany wyjazd do Włoch RAVASCLETTO / ZONCOLAN - FigowSki
+          ARCHIWUM - Zorganizowany wyjazd do Włoch RAVASCLETTO / ZONCOLAN -
+          FigowSki
         </title>
         <meta
           name="description"
@@ -51,9 +52,11 @@ export function WinterTripToItaly2025View() {
         <link rel="canonical" href={canonicalUrl} />
       </Helmet>
       <Content className={"content"}>
-        <Breadcrums namePage={"Zima-Oferta / Ferie I tydzień Włochy 2026"} />
+        <Breadcrums
+          namePage={"Zima-Oferta / ARCHIWUM - Ferie I tydzień Włochy 2026"}
+        />
         <TextBox>
-          <h1>Oferta Zima 2026 we Włoszech</h1>
+          <h1>ARCHIWUM - Oferta Zima 2026 we Włoszech</h1>
           <OfferIntroImage
             srcImage="/images/trips/2026/winter/ravascletto_zoncolan/ravascletto_zoncolan1.webp"
             altImage="Górka Ravascletto Zoncolan we Włoszech"
