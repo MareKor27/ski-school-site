@@ -11,7 +11,22 @@
         <priority>1.0</priority>
     </url>
     <url>
-        <loc>https://figowski.com/oferta-zima</loc>
+        <loc>https://figowski.com/zima-oferta/</loc>
+        <!-- <changefreq>weekly</changefreq> -->
+        <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://figowski.com/zima-oferta/wyjazd-do-wloch</loc>
+        <!-- <changefreq>weekly</changefreq> -->
+        <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://figowski.com/zima-oferta/weekend-w-polskich-gorach</loc>
+        <!-- <changefreq>weekly</changefreq> -->
+        <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://figowski.com/zima-oferta/jednodniowe-wyjazdy-blisko-warszawy</loc>
         <!-- <changefreq>weekly</changefreq> -->
         <priority>1.0</priority>
     </url>

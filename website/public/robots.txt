@@ -2,12 +2,17 @@ User-agent: *
 
 Allow: /
 Allow: /o-nas
-Allow: /oferta-zima
+Allow: /zima-oferta
+Allow: /zima-oferta/wyjazd-do-wloch
+Allow: /zima-oferta/weekend-w-polskich-gorach
+Allow: /zima-oferta/jednodniowe-wyjazdy-blisko-warszawy
 Allow: /cennik
 Allow: /galeria
 Allow: /kontakt
+
 Disallow: /administrator
 Disallow: /harmonogram
-Disallow: /api
+Disallow: /regulamin
+
 
 Sitemap: https://figowski.com/sitemap.xml
