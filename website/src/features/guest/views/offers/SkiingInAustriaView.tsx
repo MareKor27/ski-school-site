@@ -12,11 +12,9 @@ import { Breadcrums } from "~/components/breadcrumbs/Breadcrumbs";
 import { Contener } from "~/components/contener/Contener";
 import { Content } from "~/components/content/Content";
 import style from "~/components/content/Content.module.scss";
-import { Gallery } from "~/components/gallery/Gallery";
 import { TextBox } from "~/components/textbox/TextBox";
 import { useCanonicalLink } from "~/hooks/useCanonicalLink";
 import useStyles from "~/hooks/useStyle";
-import { Link } from "react-router-dom";
 import { OfferIntroImage } from "~/features/app/components/offerIntroImage/OfferIntroImage";
 import {
   CategoryBox,
