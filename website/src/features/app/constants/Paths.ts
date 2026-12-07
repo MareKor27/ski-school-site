@@ -15,6 +15,14 @@ export const Paths = {
       absolute: "/zima-oferta/jednodniowe-wyjazdy-blisko-warszawy",
       routerConfig: "zima-oferta/jednodniowe-wyjazdy-blisko-warszawy",
     },
+    SKIING_IN_AUSTRIA_KAUNERTAL_PITZTAL: {
+      absolute: "/zima-oferta/jazda-na-nartach-w-austrii-kaunertal-pitztal",
+      routerConfig: "zima-oferta/jazda-na-nartach-w-austrii-kaunertal-pitztal",
+    },
+    SKIING_IN_AUSTRIA_BAD_KLEINKIRCHHEIM: {
+      absolute: "/zima-oferta/jazda-na-nartach-w-austrii-bad-kleinkirchheim",
+      routerConfig: "zima-oferta/jazda-na-nartach-w-austrii-bad-kleinkirchheim",
+    },
   },
 
   PRICE_LIST: { absolute: "/cennik", routerConfig: "cennik" },

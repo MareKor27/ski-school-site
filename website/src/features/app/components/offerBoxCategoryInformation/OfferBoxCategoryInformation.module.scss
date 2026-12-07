@@ -107,6 +107,11 @@
 
   &-content {
     padding: 10px 0 10px 0;
+
+    ul ul {
+      padding-left: 25px;
+      list-style-type: circle;
+    }
   }
   // .offer-box-content-split {
   //   display: grid;

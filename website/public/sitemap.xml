@@ -11,14 +11,14 @@
         <priority>1.0</priority>
     </url>
     <url>
-        <loc>https://figowski.com/zima-oferta/</loc>
+        <loc>https://figowski.com/zima-oferta</loc>
         <!-- <changefreq>weekly</changefreq> -->
         <priority>1.0</priority>
     </url>
     <url>
         <loc>https://figowski.com/zima-oferta/wyjazd-do-wloch</loc>
         <!-- <changefreq>weekly</changefreq> -->
-        <priority>1.0</priority>
+        <priority>0.2</priority>
     </url>
     <url>
         <loc>https://figowski.com/zima-oferta/weekend-w-polskich-gorach</loc>
@@ -27,6 +27,16 @@
     </url>
     <url>
         <loc>https://figowski.com/zima-oferta/jednodniowe-wyjazdy-blisko-warszawy</loc>
+        <!-- <changefreq>weekly</changefreq> -->
+        <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://figowski.com/zima-oferta/jazda-na-nartach-w-austrii-kaunertal-pitztal</loc>
+        <!-- <changefreq>weekly</changefreq> -->
+        <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://figowski.com/zima-oferta/jazda-na-nartach-w-austrii-bad-kleinkirchheim</loc>
         <!-- <changefreq>weekly</changefreq> -->
         <priority>1.0</priority>
     </url>

@@ -53,6 +53,101 @@ export function MainOffertView() {
         <div className={s(`box-offert`)}>
           <div className={s(`image-section`)}>
             <img
+              src="/images/trips/2027/austria/austria-ski-kaunertal&pitztal.webp"
+              alt="Stok w Jaworkach"
+            />
+            <div className={s(`country-information`)}>
+              <img
+                src="/images/trips/flag/austria-flag.webp"
+                alt="Flaga Austrii"
+              />
+              <p>Austria</p>
+            </div>
+          </div>
+          <div className={s(`information-section`)}>
+            <h2>Narty w Austrii 2027</h2>
+            <div className={s(`location`)}>
+              <div className={s(`icon`)}>
+                <MapPin size={25} strokeWidth={1.5} />
+              </div>
+              <p>KAUNERTAL & PITZTAL</p>
+            </div>
+            <div className={s(`date`)}>
+              <div className={s(`icon`)}>
+                <CalendarFold size={25} strokeWidth={1.5} />
+              </div>
+              <p>
+                I tydzień ferii mazowieckich <br />
+                30.01 – 06.02.2027
+              </p>
+            </div>
+            <p className={s(`description`)}>
+              Zapraszamy na rodzinny wyjazd narciarski do Austrii, w malownicze
+              okolice lodowców Kaunertal i Pitztal. Ośrodki narciarskie położone
+              są na wysokości od 2150 do 3440 m n.p.m., co zapewnia bardzo dobre
+              warunki narciarskie i długi sezon zimowy.
+            </p>
+          </div>
+          <div className={s(`read-more`)}>
+            <button>
+              <Link
+                to={Paths.OFFER.SKIING_IN_AUSTRIA_BAD_KLEINKIRCHHEIM.absolute}
+              >
+                Zobacz Szczegóły
+              </Link>
+            </button>
+          </div>
+        </div>
+        <div className={s(`box-offert`)}>
+          <div className={s(`image-section`)}>
+            <img
+              src="/images/trips/2027/austria/wyjazd-do-austrii-2027.webp"
+              alt="Stok w Jaworkach"
+            />
+            <div className={s(`country-information`)}>
+              <img
+                src="/images/trips/flag/austria-flag.webp"
+                alt="Flaga Austrii"
+              />
+              <p>Austria</p>
+            </div>
+          </div>
+          <div className={s(`information-section`)}>
+            <h2>Narty w Austrii 2027</h2>
+            <div className={s(`location`)}>
+              <div className={s(`icon`)}>
+                <MapPin size={25} strokeWidth={1.5} />
+              </div>
+              <p>BAD KLEINKIRCHHEIM</p>
+            </div>
+            <div className={s(`date`)}>
+              <div className={s(`icon`)}>
+                <CalendarFold size={25} strokeWidth={1.5} />
+              </div>
+              <p>
+                II tydzień ferii mazowieckich <br /> 06-13 II 2027
+              </p>
+            </div>
+            <p className={s(`description`)}>
+              Region narciarski Bad Kleinkirchheim, to jeden z najbardziej
+              atrakcyjnych regionów narciarskich w Karyntii, który świetnie
+              łączy narciarstwo, rodzinny wypoczynek i Wellness. Położony w
+              malowniczych górach Nockberge.
+            </p>
+          </div>
+          <div className={s(`read-more`)}>
+            <button>
+              <Link
+                to={Paths.OFFER.SKIING_IN_AUSTRIA_KAUNERTAL_PITZTAL.absolute}
+              >
+                Zobacz Szczegóły
+              </Link>
+            </button>
+          </div>
+        </div>
+        <div className={s(`box-offert`)}>
+          <div className={s(`image-section`)}>
+            <img
               src="/images/trips/2026/winter/jaworki/jaworki-2026-8.webp"
               alt="Stok w Jaworkach"
             />

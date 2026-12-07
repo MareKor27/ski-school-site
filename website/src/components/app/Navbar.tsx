@@ -126,6 +126,32 @@ export function Navbar() {
             >
               <li>
                 <Link
+                  to={Paths.OFFER.SKIING_IN_AUSTRIA_BAD_KLEINKIRCHHEIM.absolute}
+                  onClick={() => {
+                    setShowSidebar(false);
+                    setShowWinterSubmenu(false);
+                  }}
+                >
+                  Narty w Austrii 2027
+                  <br />
+                  (I tydzień ferii mazowieckich)
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to={Paths.OFFER.SKIING_IN_AUSTRIA_KAUNERTAL_PITZTAL.absolute}
+                  onClick={() => {
+                    setShowSidebar(false);
+                    setShowWinterSubmenu(false);
+                  }}
+                >
+                  Narty w Austrii 2027
+                  <br />
+                  (II tydzień ferii mazowieckich)
+                </Link>
+              </li>
+              <li>
+                <Link
                   to={Paths.OFFER.TRIP_POLAND_MOUNTAINS.absolute}
                   onClick={() => {
                     setShowSidebar(false);

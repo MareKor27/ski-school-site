@@ -6,6 +6,8 @@ Allow: /zima-oferta
 Allow: /zima-oferta/wyjazd-do-wloch
 Allow: /zima-oferta/weekend-w-polskich-gorach
 Allow: /zima-oferta/jednodniowe-wyjazdy-blisko-warszawy
+Allow: /zima-oferta/jazda-na-nartach-w-austrii-kaunertal-pitztal
+Allow: /zima-oferta/jazda-na-nartach-w-austrii-bad-kleinkirchheim
 Allow: /cennik
 Allow: /galeria
 Allow: /kontakt

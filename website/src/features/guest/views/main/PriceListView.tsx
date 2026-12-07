@@ -110,7 +110,7 @@ export function PriceListView() {
             <h2>Zajęcia grupowe abonamentowe</h2>
             <ul>
               <li>
-                <b>Koszt:</b> 240 zł/osoba
+                <b>Koszt:</b> 320 zł/osoba
               </li>
               <li>
                 <b>Liczba zajęć:</b> 4 lekcje po 1,5 godziny każda (łącznie 6

@@ -38,6 +38,8 @@ import { SkiWeekendPoland } from "./pages/offers/SkiWeekendPoland";
 import { LoadingPage } from "./pages/main/LoadingPage";
 import { Statute } from "./pages/main/Statute";
 import { MainOffert } from "./pages/offers/MainOffert";
+import { SkiingInAustria2027 } from "./pages/offers/SkiingInAustria2027";
+import { SkiingInAustria2027_2 } from "./pages/offers/SkiingInAustria2027_2";
 
 function App() {
   const isLoaded = useEnvironmentStore((state) => state.isLoaded);
@@ -52,6 +54,15 @@ function App() {
         <Route index element={<Home />} />
         <Route path={Paths.ABOUT_US.absolute} element={<AboutUs />} />
         <Route path={Paths.OFFER.INDEX.absolute} element={<MainOffert />} />
+        <Route
+          path={Paths.OFFER.SKIING_IN_AUSTRIA_KAUNERTAL_PITZTAL.absolute}
+          element={<SkiingInAustria2027 />}
+        />
+        <Route
+          path={Paths.OFFER.SKIING_IN_AUSTRIA_BAD_KLEINKIRCHHEIM.absolute}
+          element={<SkiingInAustria2027_2 />}
+        />
+
         <Route
           path={Paths.OFFER.TRIP_ITALY.absolute}
           element={<WinterTripToItaly2025 />}
