@@ -101,6 +101,45 @@ export function MainOffertView() {
         <div className={s(`box-offert`)}>
           <div className={s(`image-section`)}>
             <img
+              src="/images/trips/2026/winter/ravascletto_zoncolan/ravascletto_zoncolan1.webp"
+              alt="Stock w Ravascletto / Zoncolan"
+            />
+            <div className={s(`country-information`)}>
+              <img src="/images/trips/flag/italy-flag.webp" alt="Flaga Włoch" />
+              <p>Włochy</p>
+            </div>
+          </div>
+          <div className={s(`information-section`)}>
+            <h2>Zorganizowany wyjazd do Włoch</h2>
+            <div className={s(`location`)}>
+              <div className={s(`icon`)}>
+                <MapPin size={25} strokeWidth={1.5} />
+              </div>
+              <p>RAVASCLETTO / ZONCOLAN</p>
+            </div>
+            <div className={s(`date`)}>
+              <div className={s(`icon`)}>
+                <CalendarFold size={25} strokeWidth={1.5} />
+              </div>
+              <p>30.01–06.02.2027</p>
+            </div>
+            <p className={s(`description`)}>
+              Zorganizowany wyjazd narciarski do ośrodka narciarskiego
+              Ravascletto / Zoncolan w&nbsp;Włoszech. Malownicze krajobrazy i
+              słoneczne stoki.
+            </p>
+          </div>
+          <div className={s(`read-more`)}>
+            <button>
+              <Link to={Paths.OFFER.TRIP_ITALY_2027.absolute}>
+                Zobacz Szczegóły
+              </Link>
+            </button>
+          </div>
+        </div>
+        <div className={s(`box-offert`)}>
+          <div className={s(`image-section`)}>
+            <img
               src="/images/trips/2027/austria/wyjazd-do-austrii-2027.webp"
               alt="Stok w Jaworkach"
             />
@@ -145,6 +184,7 @@ export function MainOffertView() {
             </button>
           </div>
         </div>
+
         <div className={s(`box-offert`)}>
           <div className={s(`image-section`)}>
             <img
@@ -188,43 +228,7 @@ export function MainOffertView() {
             </button>
           </div>
         </div>
-        {/* <div className={s(`box-offert`)}>
-          <div className={s(`image-section`)}>
-            <img
-              src="/images/trips/2026/winter/ravascletto_zoncolan/ravascletto_zoncolan1.webp"
-              alt="Stock w Ravascletto / Zoncolan"
-            />
-            <div className={s(`country-information`)}>
-              <img src="/images/trips/flag/italy-flag.webp" alt="Flaga Włoch" />
-              <p>Włochy</p>
-            </div>
-          </div>
-          <div className={s(`information-section`)}>
-            <h2>Zorganizowany wyjazd do Włoch</h2>
-            <div className={s(`location`)}>
-              <div className={s(`icon`)}>
-                <MapPin size={25} strokeWidth={1.5} />
-              </div>
-              <p>RAVASCLETTO / ZONCOLAN</p>
-            </div>
-            <div className={s(`date`)}>
-              <div className={s(`icon`)}>
-                <CalendarFold size={25} strokeWidth={1.5} />
-              </div>
-              <p>17 – 24 I 2026</p>
-            </div>
-            <p className={s(`description`)}>
-              Zorganizowany wyjazd narciarski do ośrodka narciarskiego
-              Ravascletto / Zoncolan w&nbsp;Włoszech. Malownicze krajobrazy i
-              słoneczne stoki.
-            </p>
-          </div>
-          <div className={s(`read-more`)}>
-            <button>
-              <Link to={Paths.OFFER.TRIP_ITALY.absolute}>Zobacz Szczegóły</Link>
-            </button>
-          </div>
-        </div> */}
+
         <div className={s(`box-offert`)}>
           <div className={s(`image-section`)}>
             <img

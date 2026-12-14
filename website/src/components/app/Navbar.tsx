@@ -152,6 +152,17 @@ export function Navbar() {
               </li>
               <li>
                 <Link
+                  to={Paths.OFFER.TRIP_ITALY_2027.absolute}
+                  onClick={() => {
+                    setShowSidebar(false);
+                    setShowWinterSubmenu(false);
+                  }}
+                >
+                  Włochy 2027 <br /> (I tydzień ferii mazowieckich)
+                </Link>
+              </li>
+              <li>
+                <Link
                   to={Paths.OFFER.TRIP_POLAND_MOUNTAINS.absolute}
                   onClick={() => {
                     setShowSidebar(false);
@@ -161,18 +172,6 @@ export function Navbar() {
                   Weekend w polskich górach
                 </Link>
               </li>
-
-              {/* <li>
-                <Link
-                  to={Paths.OFFER.TRIP_ITALY.absolute}
-                  onClick={() => {
-                    setShowSidebar(false);
-                    setShowWinterSubmenu(false);
-                  }}
-                >
-                  Włochy 2026
-                </Link>
-              </li> */}
 
               <li>
                 <Link

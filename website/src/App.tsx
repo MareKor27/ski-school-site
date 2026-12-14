@@ -40,6 +40,7 @@ import { Statute } from "./pages/main/Statute";
 import { MainOffert } from "./pages/offers/MainOffert";
 import { SkiingInAustria2027 } from "./pages/offers/SkiingInAustria2027";
 import { SkiingInAustria2027_2 } from "./pages/offers/SkiingInAustria2027_2";
+import { WinterTripToItaly2027 } from "./pages/offers/WinterTripToItaly2027";
 
 function App() {
   const isLoaded = useEnvironmentStore((state) => state.isLoaded);
@@ -67,6 +68,11 @@ function App() {
           path={Paths.OFFER.TRIP_ITALY.absolute}
           element={<WinterTripToItaly2025 />}
         />
+        <Route
+          path={Paths.OFFER.TRIP_ITALY_2027.absolute}
+          element={<WinterTripToItaly2027 />}
+        />
+
         <Route
           path={Paths.OFFER.TRIP_POLAND_MOUNTAINS.absolute}
           element={<SkiWeekendPoland />}

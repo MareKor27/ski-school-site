@@ -7,6 +7,10 @@ export const Paths = {
       absolute: "/zima-oferta/wyjazd-do-wloch",
       routerConfig: "zima-oferta/wyjazd-do-wloch",
     },
+    TRIP_ITALY_2027: {
+      absolute: "/zima-oferta/wyjazd-do-wloch-2027",
+      routerConfig: "zima-oferta/wyjazd-do-wloch-2027",
+    },
     TRIP_POLAND_MOUNTAINS: {
       absolute: "/zima-oferta/weekend-w-polskich-gorach",
       routerConfig: "zima-oferta/weekend-w-polskich-gorach",
